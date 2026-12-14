@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up – Invoice Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+<div class="app-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Invoice Generator</a>
+  </div>
+</div>
+
+<div class="auth-card">
+  <div class="auth-heading">Create your account</div>
+  <div class="auth-subheading">Save every invoice you download to your history.</div>
+  <div class="message-box"></div>
+  <div class="field"><div class="field-label">Business name</div><input class="input" data-field="businessName" autocomplete="organization"></div>
+  <div class="field"><div class="field-label">Business email</div><input class="input" type="email" data-field="email" autocomplete="email"></div>
+  <div class="field"><div class="field-label">Password</div><input class="input" type="password" data-field="password" autocomplete="new-password"></div>
+  <div class="field"><div class="field-label">Confirm password</div><input class="input" type="password" data-field="confirmPassword" autocomplete="new-password"></div>
+  <div class="button button-block submit-button">Sign up</div>
+  <div class="auth-switch">Already have an account? <a href="signin.html">Sign in</a></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/signup.js"></script>
+</body>
+</html>
